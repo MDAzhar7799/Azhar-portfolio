@@ -19,7 +19,7 @@ Personal portfolio website of **Md Azhar** (B.Tech CSE, Lovely Professional Univ
 
 - **Patient Care – Voice-Based AI Symptom Assistant** — Python, FastAPI, Google Gemini API, ReportLab, Vercel ([Live Demo](https://azharpatientcare.vercel.app/))
 - **AI-Invest - AI Investment Research Agent** — LangChain.js, OpenAI API, React.js, Node.js, Scikit-learn
-- **Talkify** — Python, NLP, Flask, PyTorch, Hugging Face Transformers
+- **Talkify** — Python, NLP, Flask, PyTorch, Hugging Face Transformers ([Live Demo](https://azhar-talk.vercel.app/))
 - **Weather Forecasting** — Python, Pandas, Scikit-learn, LSTM, Streamlit
 - **Food Express** — HTML, CSS, JavaScript, React.js, Node.js
 - **Classic Chess Game** — C++, OOP, Algorithm Design
