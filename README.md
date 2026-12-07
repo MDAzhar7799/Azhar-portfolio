@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Md Azhar** (B.Tech CSE, Lovely Professional University) showcasing projects across **AI/ML, Data Science, Full-Stack Web Development, Android, Power BI, and C++**, along with certifications, achievements, education, and an integrated contact form.
 
-🌐 **Live Site:** [https://mdazhar-portfolio.netlify.app/](https://mdazhar-portfolio.netlify.app/)
+🌐 **Live Site:** [https://mdazhar-portfolio1.netlify.app/](https://mdazhar-portfolio1.netlify.app/)
 
 ---
 
