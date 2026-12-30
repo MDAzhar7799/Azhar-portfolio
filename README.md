@@ -17,6 +17,7 @@ Personal portfolio website of **Md Azhar** (B.Tech CSE, Lovely Professional Univ
 
 ## 🚀 Featured Projects
 
+- **SmartProductCal** — Computer Vision, LLM, RAG, LangChain, Vercel ([GitHub](https://github.com/MDAzhar7799/azhar-smartproductCal) | [Live Demo](https://azhar-smartproductcal.vercel.app/))
 - **Patient Care – Voice-Based AI Symptom Assistant** — Python, FastAPI, Google Gemini API, ReportLab, Vercel ([Live Demo](https://azharpatientcare.vercel.app/))
 - **AI-Invest - AI Investment Research Agent** — LangChain.js, OpenAI API, React.js, Node.js, Scikit-learn ([Live Demo](https://azhar-ai-invest.vercel.app/))
 - **Talkify** — Python, NLP, Flask, PyTorch, Hugging Face Transformers ([Live Demo](https://azhar-talk.vercel.app/))
